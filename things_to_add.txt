@@ -1,0 +1,12 @@
+Add a scoring system ----X
+Implement multiple lives and respawning  ----X
+Add an explosion effect for the asteroids  ----X
+Add acceleration to the player movement  ----X
+Make the objects wrap around the screen instead of disappearing  ----X
+Add a background image  ----X
+Create different weapon types  ----X
+Make the asteroids lumpy instead of perfectly round  ----X
+Make the ship have a triangular hitbox instead of a circular one  ----X
+Add a shield power-up  ----X
+Add a speed power-up  ----X
+Add bombs that can be dropped  ----X
